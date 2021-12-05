@@ -1,0 +1,13 @@
+- Added Straight Flowers
+- Added Rainbow Building Blocks
+- Added Smooth Woods and Logs in every wood
+- Added Seamless Planks in every wood
+- Added Colored Woods and Planks
+- Added Table Saws and their Blades
+- Added Dye Crafting Table
+- Added Mortar
+- Added End Block
+- Added Rainbow Dye
+- Added Mysterious Shears
+- Added Redstone Key
+- Added Panels and Plates Items for all woods and iron, gold and quartz
