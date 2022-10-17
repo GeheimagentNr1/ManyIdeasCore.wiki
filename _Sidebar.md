@@ -6,4 +6,4 @@
 * [[1.2.0|Changelog 1.2.0]]
 * [[1.2.1|Changelog 1.2.1]]
 
-[Download](https://www.curseforge.com/minecraft/mc-mods/many-ideas-core/files)
+[Download](https://www.curseforge.com/minecraft/mc-mods/manyideas-core/files)
