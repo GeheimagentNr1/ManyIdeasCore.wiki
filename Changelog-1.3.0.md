@@ -1,0 +1,1 @@
+- Add Template EveryDirectionBlock that can be used in other mods
