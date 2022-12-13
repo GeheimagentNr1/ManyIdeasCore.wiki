@@ -1,0 +1,1 @@
+- Fix MultiBlock drop items algorithm
