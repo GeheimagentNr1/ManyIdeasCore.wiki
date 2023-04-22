@@ -1,7 +1,7 @@
 Welcome to the ManyIdeas Core wiki!  
 
 This is a Minecraft Forge mod.  
-It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/manyideas-core).
+It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/manyideas-core) and [Modrinth](https://modrinth.com/mod/manyideas-core).  
 
 ## Support
 Support                   | Supported Minecraft Versions
