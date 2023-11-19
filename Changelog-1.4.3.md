@@ -1,0 +1,1 @@
+- Fix tooltips and title label for Dye Crafting Table and Table Saws
