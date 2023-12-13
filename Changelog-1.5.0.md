@@ -1,0 +1,2 @@
+- Fix: Unknown recipe category warnings
+- Split "dyed" recipe into "dyed_shaped" and "dyed_shapeless" and "color" ingredient to "color_item" and "color_tag" to make color ingredient and dyed recipes working in Minecraft 1.20.4
