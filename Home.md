@@ -22,3 +22,4 @@ End of Support            | up to 1.18.1, 1.19-1.19.3
 * [[1.4.2|Changelog 1.4.2]]
 * [[1.4.3|Changelog 1.4.3]]
 * [[1.5.0|Changelog 1.5.0]]
+* [[1.6.0|Changelog 1.6.0]]
