@@ -13,5 +13,6 @@
 * [[1.5.0|Changelog 1.5.0]]
 * [[1.6.0|Changelog 1.6.0]]
 * [[2.0.0|Changelog 2.0.0]]
+* [[3.0.0|Changelog 3.0.0]]
 
 [Download](https://www.curseforge.com/minecraft/mc-mods/manyideas-core/files)
