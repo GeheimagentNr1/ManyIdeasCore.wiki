@@ -1,0 +1,10 @@
+- Add compatibility for minecraft version 1.21.2, 1.21.3
+- Add compatibility for minecraft version 1.21.4
+- Add compatibility for minecraft version 1.21.5
+- Add compatibility for minecraft version 1.21.6, 1.21.7, 1.21.8
+- Add compatibility for minecraft version 1.21.9, 1.21.10
+- Add compatibility for minecraft version 1.21.11
+- Add compatibility for minecraft version 26.1, 26.1.1, 26.1.2, 26.2
+- Add compatibility for minecraft version 26.3
+- Fix rainbow stained glass blocks and panes dropping without silk touch
+- Fix straight flowers not being compostable

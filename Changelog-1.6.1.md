@@ -1,0 +1,3 @@
+- Fix the background of the dyeing category in JEI being black without slots (the JEI texture used for it was moved in JEI for 1.19.3 and newer) (Minecraft 1.19.4 only)
+- Fix the background of the dyeing category in JEI being black without slots in newer JEI versions (the JEI texture used for it was removed) (Minecraft 1.20.1 only)
+- Re-add the JEI integration: recipes of the table saws (stone, iron, diamond), of dyeing and of grinding are shown in JEI again (it was not included since the port to 1.20.4) (Minecraft 1.20.4 only)
