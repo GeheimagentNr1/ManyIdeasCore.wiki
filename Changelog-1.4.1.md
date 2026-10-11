@@ -1,1 +1,2 @@
 - Added straight flowers to minecraft:small_flowers or minecraft:tall_flowers tags
+- Fix the background of the dyeing category in JEI being black without slots (the JEI texture used for it was moved in JEI for 1.19.3 and newer) (Minecraft 1.19.3 only)
